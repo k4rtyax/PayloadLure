@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+canaries/
+ref/
+hasil/
+*.json
